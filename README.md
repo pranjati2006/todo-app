@@ -4,12 +4,7 @@ A full-stack task manager built with **MongoDB, Express, React, and Node.js**.
 Users register/log in, create tasks with due dates and reminders, and get
 notified (browser notification + in-app toast) when a reminder is due.
 
-> **Note on the links you asked for:** I can't create a live GitHub repo or a
-> live deployed URL on your behalf — that needs your own GitHub account and
-> hosting accounts. What I've done instead is build the **complete, working
-> project below** and give you copy-paste steps that get you a real repo link
-> and a real live URL in about 15 minutes. Everything is ready to push and
-> deploy as-is.
+
 
 ---
 
@@ -45,7 +40,7 @@ todo-app/
 ## 1. Run it locally
 
 ### Prerequisites
-- Node.js 18+
+- Node.js 
 - A MongoDB database — either local `mongod`, or a free [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) cluster (recommended, and required for step 3)
 
 ### Backend
@@ -81,8 +76,6 @@ git add .
 git commit -m "Initial commit: MERN to-do list with reminders"
 ```
 
-Create a new **empty** repo on GitHub (no README/license, so there's no
-conflict) — either on github.com ("New repository") or with the CLI:
 
 ```bash
 gh repo create todo-app-with-reminders --public --source=. --remote=origin
@@ -135,8 +128,6 @@ backend so CORS allows requests from your live frontend.
 
 Your live app link is your Vercel URL — that's what you share as the "deploy link."
 
-> Free-tier note: Render's free web services sleep after inactivity, so the
-> first request after idling can take ~30–60 seconds to wake up.
 
 ---
 
